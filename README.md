@@ -31,13 +31,6 @@ The photos are cached on your end for 1 day, which is why you don't get a new on
 
 While some placeholder image websites dynamically create new images, this service is SVG-based. For this to work properly, all photos have been encoded to Base64.
 
-## Hosting
-Cloudflare Pages (project `horsehead`). The static pages are in `dist/`, and
-`functions/[[path]].js` builds the SVGs (photos in `src/photos.js`).
-
-* Local: `npm install && npm run dev`
-* Deploy: `npm run deploy`
-
 ## Contributing
 If you found a bug that needs fixing, or have a feature you want to discuss or implement, feel free to open an issue or a pull request. I mean honestly though, I may not reply. It's hard to type when you're a human wearing an uncomfortable latex horse head mask.
 
